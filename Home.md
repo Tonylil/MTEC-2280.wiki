@@ -1,5 +1,5 @@
 Welcome to the MTEC-2280 wiki!
-This is FanZhong Zeng.
+This is FanZhong Zeng.![](https://github.com/Tonylil/MTEC-2280/blob/master/Poro%209.png)
 
 # _Arduino Projects:_
  - [Analog Test](https://github.com/Tonylil/MTEC-2280/wiki/Analog-Test)
