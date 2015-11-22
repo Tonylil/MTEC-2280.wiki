@@ -25,6 +25,6 @@ In here, the hero will get into fights with different type of ice/snow type of m
 
 In here the Hero will get onto a boat, and start a endless wave type of game. Hero will encounter different types of scenario and tries to solve them. Some will recover the Ship's durability, some will lower it if handle incorrectly. There will be a score system to see how many time your ship was damage, healed, and how long you lasted before death.
 
-# Stage 3b: 
+# Stage 3b: Volcano
 
 In here, the Hero went inside the ice mountain and found out that it is an active volcano. The entrance will be blocked and the game will start a endless wave that last until the Hero dies. In here there will be many enemies and scenario where it can lower the HP of the Hero if handle incorrectly. The difference between this and the Ocean is that you cannot recover HP. Think of it as a Hard mode of the Ocean.
