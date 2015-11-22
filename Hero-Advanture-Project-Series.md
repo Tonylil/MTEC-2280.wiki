@@ -19,7 +19,7 @@ In here, the hero will get into a fight with a monkey. The game at this point wi
 
 # Stage 2b: Ice Mountain
 
-In here, the hero will get into fights with different type of ice/snow type of monsters. The game will turn into a [Western Cowboy Style Duel](https://www.youtube.com/watch?v=23nm255cqiU). Where once you encounter an enemy, there will be an invisible counter that's counting down. Once it hit 0, the screen will say something like Attack. And whoever attacks first (You or the Monster) will kill the opponent (In your case, you lose an HP). If the Hero attacks too early, the enemy will attack you, since you mess up in the Duel and loses one HP. To continue with the story, the Hero have to kill X amount of enemies. The next part of the story is inside a volcano.
+In here, the hero will get into fights with different type of ice/snow type of monsters. The game will turn into a [Quick Draw](https://www.youtube.com/watch?v=23nm255cqiU) style. Where once you encounter an enemy, there will be an invisible counter that's counting down. Once it hit 0, the screen will say something like Attack. And whoever attacks first (You or the Monster) will kill the opponent (In your case, you lose an HP). If the Hero attacks too early, the enemy will attack you, since you mess up in the Duel and loses one HP. To continue with the story, the Hero have to kill X amount of enemies. The next part of the story is inside a volcano.
 
 # Stage 3a: Ocean
 
