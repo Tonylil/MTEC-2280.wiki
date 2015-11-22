@@ -10,3 +10,4 @@ Wiring:
 ![](https://github.com/Tonylil/MTEC-2280/blob/master/20151122_161544.jpg?raw=true)
 
 Click [Here](https://github.com/Tonylil/MTEC-2280/blob/master/theHeroAdvantureNEWpart1_Cave.ino) for Code.
+Note: The Left/Right Direction in the game was meant to have an effect in the later games. Therefore it doesn't have any impact to this game.
