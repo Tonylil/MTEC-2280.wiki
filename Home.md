@@ -1,7 +1,7 @@
 Welcome to the MTEC-2280 wiki!
 This is FanZhong Zeng.
 
-Arduino Projects:
+# _Arduino Projects:_
  - [Analog Test](https://github.com/Tonylil/MTEC-2280/wiki/Analog-Test)
  - [Group Project 1](https://github.com/Tonylil/MTEC-2280/wiki/Group-Project-1)
  - [Group Project 2: Hero Advanture Part 1: Cave](https://github.com/Tonylil/MTEC-2280/wiki/Group-Project-2:-Hero-Advanture-Part-1:-Cave)
