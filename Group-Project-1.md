@@ -1,4 +1,5 @@
 Name: Up up down down left right left right B A Start
+
 By: FanZhong Zeng and Robert Waller
 		
 The Project uses buttons to trigger the movement of LED lights in the board. Four buttons, representing the arrow keys. A 2 by 2 grid for the movement.
